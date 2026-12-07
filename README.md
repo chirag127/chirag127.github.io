@@ -7,9 +7,9 @@ Personal landing page for **Chirag Singhal** — served by GitHub Pages at **[ch
 
 ## What it is
 
-A single self-contained `index.html` (inline CSS, no build step, no framework) that acts as two things at once:
+A single `index.html` styled by the Clear Paper stylesheet `clear-paper.css` (no build step, no framework) that acts as two things at once:
 
-1. **A landing page** — a minimal dark-theme intro with links out to the projects and profiles that matter.
+1. **A landing page** — a short intro, main links, and public projects grouped by type (userscripts, extensions, MCP servers, apps, websites, data APIs, agent plugins, other).
 2. **A CNAME target** — the canonical host that personal vanity subdomains point at.
 
 ### Subdomains pointed here
@@ -27,10 +27,19 @@ Each `CNAME`s to `chirag127.github.io`, so this one page answers for all of them
 
 ```
 chirag127.github.io/
-├── index.html        # the entire page — inline CSS, zero dependencies
-├── README.md         # this file
-└── .mega-linter.yml  # lint config
+├── index.html        # the whole page; small inline <style> on top of Clear Paper
+├── clear-paper.css   # full copy of repos/own/public/clear-paper/web/clear-paper.css
+├── AGENTS.md         # agent instructions
+├── okf/              # OKF knowledge bundle (start at okf/index.md)
+├── LICENSE           # MIT
+└── .mega-linter.yml  # MegaLinter config
 ```
+
+## Install, test and configuration
+
+- Install: nothing. There are no dependencies.
+- Test: no test suite. MegaLinter runs with `.mega-linter.yml` (some linters disabled).
+- Configuration: none at runtime. Pages serves `main` at the root.
 
 ## Run locally
 
