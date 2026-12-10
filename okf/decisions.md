@@ -1,14 +1,19 @@
 ---
 type: Reference
-description: Decisions visible in the code and git history.
+description: Decisions for the project index page.
 tags: [decisions]
-generated: {by: claude-code, at: 2026-12-07}
+generated: {by: claude-code, at: 2026-12-10}
 ---
 
 # Decisions
 
-- No build step and no dependencies. The page is plain HTML and CSS.
-- Clear Paper styling. `clear-paper.css` is a full copy of the shared file; refresh it by copying the whole file.
-- Accessibility rules: one H1, skip link, landmarks, underlined links, 48px targets, no motion.
-- The repo `CNAME` file was removed (commit `5ebfed1`) so Pages serves `chirag127.github.io`. AGENTS.md still mentions `CNAME`; the Pages API reported custom domain `gh.oriz.in` on 2026-12-07.
-- Canonical URL is `https://chirag127.com/` (commit `75b6a3c`).
+- No build step and no dependencies. Plain HTML plus Basecoat CSS from a pinned CDN URL.
+- 2026-12-10: Clear Paper retired (workspace UI rule). `clear-paper.css` deleted; the page uses
+  the Basecoat default look.
+- No `CNAME` file and no Pages custom domain (Pages API `cname: null`, checked 2026-12-10).
+  Vanity hosts (is-a.dev, thedev.id, is-a-good.dev, is-cool.dev) CNAME here. A custom domain
+  would move every `chirag127.github.io/<repo>/` project page, so it needs owner approval.
+- 2026-12-10: Canonical roles. This page is the project index and its own canonical URL.
+  `chirag127.com` is the portfolio (rebuild pending, DNS not live). `me.oriz.in` is the media hub.
+- The list shows only public repos that exist, and only live links that answer. On 2026-12-10
+  77 deleted or private repos and 32 dead live links (NXDOMAIN or 404) were removed.
